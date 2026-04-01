@@ -1,0 +1,771 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "MathFunc",
+    "printedName": "MathFunc",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MathFunc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MathFunc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "MFRoundingRule",
+        "printedName": "MFRoundingRule",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "floor",
+            "printedName": "floor",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MathFunc.MFRoundingRule.Type) -> MathFunc.MFRoundingRule",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MFRoundingRule",
+                    "printedName": "MathFunc.MFRoundingRule",
+                    "usr": "c:@M@MathFunc@E@MFRoundingRule"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MathFunc.MFRoundingRule.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MFRoundingRule",
+                        "printedName": "MathFunc.MFRoundingRule",
+                        "usr": "c:@M@MathFunc@E@MFRoundingRule"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@MathFunc@E@MFRoundingRule@MFRoundingRuleFloor",
+            "mangledName": "$s8MathFunc14MFRoundingRuleO5flooryA2CmF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 0
+          },
+          {
+            "kind": "Var",
+            "name": "ceil",
+            "printedName": "ceil",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MathFunc.MFRoundingRule.Type) -> MathFunc.MFRoundingRule",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MFRoundingRule",
+                    "printedName": "MathFunc.MFRoundingRule",
+                    "usr": "c:@M@MathFunc@E@MFRoundingRule"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MathFunc.MFRoundingRule.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MFRoundingRule",
+                        "printedName": "MathFunc.MFRoundingRule",
+                        "usr": "c:@M@MathFunc@E@MFRoundingRule"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@MathFunc@E@MFRoundingRule@MFRoundingRuleCeil",
+            "mangledName": "$s8MathFunc14MFRoundingRuleO4ceilyA2CmF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 1
+          },
+          {
+            "kind": "Var",
+            "name": "round",
+            "printedName": "round",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(MathFunc.MFRoundingRule.Type) -> MathFunc.MFRoundingRule",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MFRoundingRule",
+                    "printedName": "MathFunc.MFRoundingRule",
+                    "usr": "c:@M@MathFunc@E@MFRoundingRule"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "MathFunc.MFRoundingRule.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MFRoundingRule",
+                        "printedName": "MathFunc.MFRoundingRule",
+                        "usr": "c:@M@MathFunc@E@MFRoundingRule"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@MathFunc@E@MFRoundingRule@MFRoundingRuleRound",
+            "mangledName": "$s8MathFunc14MFRoundingRuleO5roundyA2CmF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 2
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "MathFunc.MFRoundingRule?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MFRoundingRule",
+                    "printedName": "MathFunc.MFRoundingRule",
+                    "usr": "c:@M@MathFunc@E@MFRoundingRule"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8MathFunc14MFRoundingRuleO8rawValueACSgSi_tcfc",
+            "mangledName": "$s8MathFunc14MFRoundingRuleO8rawValueACSgSi_tcfc",
+            "moduleName": "MathFunc",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8MathFunc14MFRoundingRuleO8rawValueSivp",
+            "mangledName": "$s8MathFunc14MFRoundingRuleO8rawValueSivp",
+            "moduleName": "MathFunc",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8MathFunc14MFRoundingRuleO8rawValueSivg",
+                "mangledName": "$s8MathFunc14MFRoundingRuleO8rawValueSivg",
+                "moduleName": "MathFunc",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "c:@M@MathFunc@E@MFRoundingRule",
+        "mangledName": "$s8MathFunc14MFRoundingRuleO",
+        "moduleName": "MathFunc",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "MFCalculator",
+        "printedName": "MFCalculator",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "MFCalculator",
+                "printedName": "MathFunc.MFCalculator",
+                "usr": "c:@M@MathFunc@objc(cs)MFCalculator"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@MathFunc@objc(cs)MFCalculator(cpy)shared",
+            "mangledName": "$s8MathFunc12MFCalculatorC6sharedACvpZ",
+            "moduleName": "MathFunc",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MFCalculator",
+                    "printedName": "MathFunc.MFCalculator",
+                    "usr": "c:@M@MathFunc@objc(cs)MFCalculator"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@MathFunc@objc(cs)MFCalculator(cm)shared",
+                "mangledName": "$s8MathFunc12MFCalculatorC6sharedACvgZ",
+                "moduleName": "MathFunc",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "add",
+            "printedName": "add(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MathFunc@objc(cs)MFCalculator(im)add::",
+            "mangledName": "$s8MathFunc12MFCalculatorC3addyS2d_SdtF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "subtract",
+            "printedName": "subtract(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MathFunc@objc(cs)MFCalculator(im)subtract::",
+            "mangledName": "$s8MathFunc12MFCalculatorC8subtractyS2d_SdtF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "multiply",
+            "printedName": "multiply(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MathFunc@objc(cs)MFCalculator(im)multiply::",
+            "mangledName": "$s8MathFunc12MFCalculatorC8multiplyyS2d_SdtF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "divide",
+            "printedName": "divide(_:by:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MathFunc@objc(cs)MFCalculator(im)divide:by:",
+            "mangledName": "$s8MathFunc12MFCalculatorC6divide_2byS2d_SdtF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "power",
+            "printedName": "power(_:exponent:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MathFunc@objc(cs)MFCalculator(im)power:exponent:",
+            "mangledName": "$s8MathFunc12MFCalculatorC5power_8exponentS2d_SdtF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "squareRoot",
+            "printedName": "squareRoot(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MathFunc@objc(cs)MFCalculator(im)squareRoot:",
+            "mangledName": "$s8MathFunc12MFCalculatorC10squareRootyS2dF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "applyRounding",
+            "printedName": "applyRounding(_:rule:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "MFRoundingRule",
+                "printedName": "MathFunc.MFRoundingRule",
+                "usr": "c:@M@MathFunc@E@MFRoundingRule"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MathFunc@objc(cs)MFCalculator(im)applyRounding:rule:",
+            "mangledName": "$s8MathFunc12MFCalculatorC13applyRounding_4ruleS2d_AA14MFRoundingRuleOtF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "factorial",
+            "printedName": "factorial(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MathFunc@objc(cs)MFCalculator(im)factorial:",
+            "mangledName": "$s8MathFunc12MFCalculatorC9factorialyS2iF",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "sdkVersion",
+            "printedName": "sdkVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@MathFunc@objc(cs)MFCalculator(py)sdkVersion",
+            "mangledName": "$s8MathFunc12MFCalculatorC10sdkVersionSSvp",
+            "moduleName": "MathFunc",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@MathFunc@objc(cs)MFCalculator(im)sdkVersion",
+                "mangledName": "$s8MathFunc12MFCalculatorC10sdkVersionSSvg",
+                "moduleName": "MathFunc",
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@MathFunc@objc(cs)MFCalculator",
+        "mangledName": "$s8MathFunc12MFCalculatorC",
+        "moduleName": "MathFunc",
+        "objc_name": "MFCalculator",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/amardeep\/Documents\/Amardeep\/PodsDemos\/MathFunc\/MathFunc\/MFRoundingRule.swift",
+      "kind": "IntegerLiteral",
+      "offset": 188,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/amardeep\/Documents\/Amardeep\/PodsDemos\/MathFunc\/MathFunc\/MFRoundingRule.swift",
+      "kind": "IntegerLiteral",
+      "offset": 207,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/amardeep\/Documents\/Amardeep\/PodsDemos\/MathFunc\/MathFunc\/MFRoundingRule.swift",
+      "kind": "IntegerLiteral",
+      "offset": 226,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/amardeep\/Documents\/Amardeep\/PodsDemos\/MathFunc\/MathFunc\/MFRoundingRule.swift",
+      "kind": "StringLiteral",
+      "offset": 2563,
+      "length": 7,
+      "value": "\"1.0.0\""
+    }
+  ]
+}

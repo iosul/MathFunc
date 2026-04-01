@@ -1,0 +1,39 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name MathFunc
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc public enum MFRoundingRule : Swift.Int {
+  case floor = 0
+  case ceil = 1
+  case round = 2
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.Int)
+  #endif
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc(MFCalculator) public class MFCalculator : ObjectiveC.NSObject {
+  @objc public static let shared: MathFunc.MFCalculator
+  @objc public func add(_ a: Swift.Double, _ b: Swift.Double) -> Swift.Double
+  @objc public func subtract(_ a: Swift.Double, _ b: Swift.Double) -> Swift.Double
+  @objc public func multiply(_ a: Swift.Double, _ b: Swift.Double) -> Swift.Double
+  @objc public func divide(_ a: Swift.Double, by b: Swift.Double) -> Swift.Double
+  @objc public func power(_ base: Swift.Double, exponent: Swift.Double) -> Swift.Double
+  @objc public func squareRoot(_ value: Swift.Double) -> Swift.Double
+  @objc public func applyRounding(_ value: Swift.Double, rule: MathFunc.MFRoundingRule) -> Swift.Double
+  @objc public func factorial(_ n: Swift.Int) -> Swift.Int
+  @objc public var sdkVersion: Swift.String {
+    @objc get
+  }
+  @objc deinit
+}
+extension MathFunc.MFRoundingRule : Swift.Equatable {}
+extension MathFunc.MFRoundingRule : Swift.Hashable {}
+extension MathFunc.MFRoundingRule : Swift.RawRepresentable {}
